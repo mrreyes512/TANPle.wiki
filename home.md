@@ -1,7 +1,10 @@
 # TANPle Wiki
 **Take A Number Please**
 
-TANPle Bot will digitize the traditional Customer Support desk found in department stores. When you approach the desk, you're presented with a
+#### Concept
+The concept of TANPle is taking the traditional inbound blind-calls which clog up Customer Support lines and turning it into a bot-facilitated digital ticket experience. By gathering just a little information up front, TANPle will allow support teams to do a little pre-engagement leg-work, and possibly resolve issues prior to customer call-back.
+
+Please read the project README for more details and instructions for usage.
 
 ## Getting Started
 
