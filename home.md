@@ -18,13 +18,63 @@ Backend storage is managed by a [Heroku Postgres](https://www.heroku.com/postgre
 
 [Key Concepts](key_concepts.md)
 -------------------------------
-How each tool is properly used
+How each tool is properly used.
+
+Installation
+-------------------------------
+Interested in installing this yourself? Lets walk through how to get this launched so you can test things out.
+
+### 1 - Deploy Your Webhook
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/mrreyes512/TANPle/tree/feature/polish) <- This will fork the TANPle project and deploy on your own instance of Heroku. You will have to come up with a **unique Application name**. Please jot it down, you'll need it below.
+
+* Download the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli), and it will allow you to interact with your app as if it were local to your laptop.
+
+> Make sure and log into Heroku CLI by: `$ heroku login`
+
+### 2 - Build Your CI/CD Pipeline
+Heroku offers a deploy from Git option. This allows remote monitoring from Github, or Bitbucket, but for this walkthrough, we'll use Heroku's own Git infrastructure.
+
+**Clone your deployed webhook locally by**
+```
+$ heroku apps
+$ heroku git:clone -a <your app name>
+```
+**Verify your remote is set up properly**
+```
+$ cd <your app name>
+$ git remote -v
+heroku  https://git.heroku.com/<your app name>
+```
+
+Make a change to the README file as a test, then push back to Heroku to verify your app redeploys automatically.
+```
+$ git add .
+$ git commit -am "make it better"
+$ git push heroku master
+```
+
+**Watch the application logs with:**
+```
+$ heroku logs -t -a <your app name>
+```
+
+### 3 - Deploy Your Database
+* Spinning up a [Postgres DB addon on Heroku](https://devcenter.heroku.com/articles/heroku-postgresql#provisioning-heroku-postgres) is as simple as:
+```
+$ heroku addons:create heroku-postgresql:hobby-dev
+```
+
+### 4 - Stand up the DB Schema
+
+> TODO: Make a cool python script to build schema
+
+### 5 - Stand up Dialogflow
+
+
 
 [Contributing](contributing.md)
 -------------------------------
 Learn how to properly run this project yourself.
-
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/mrreyes512/TANPle/tree/feature/polish)
 
 
 ## Authors
@@ -34,5 +84,7 @@ Learn how to properly run this project yourself.
 
 ## Acknowledgments
 
+* [Kevin D - Introduction to Dialogflow](https://youtu.be/DkZmVLHoCLo)
+* [Naresh Ganatra - building a Chatbot](https://youtu.be/V_oi_tf0AIw)
 * [Dialogflow's Yahoo Weather Webhook](https://github.com/dialogflow/fulfillment-webhook-weather-python)
 * Special Thanks to Graham and Clara for their Python expertise and guidance.
