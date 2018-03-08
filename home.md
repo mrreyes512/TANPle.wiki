@@ -14,7 +14,7 @@ On it's surface: TANPle is a [Flask-based](http://flask.pocoo.org/) [Webhook](ht
 
 Backend storage is managed by a [Heroku Postgres](https://www.heroku.com/postgres) database and information is transacted using [SQLAlchemy](https://www.sqlalchemy.org/).
 
-> INSERT IMAGE HERE
+![TANPle Architecture](www/TANPle_architecture.png)
 
 [Key Concepts](key_concepts.md)
 -------------------------------
