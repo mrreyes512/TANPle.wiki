@@ -16,9 +16,13 @@ Backend storage is managed by a [Heroku Postgres](https://www.heroku.com/postgre
 
 ![TANPle Architecture](www/TANPle_architecture.png)
 
-[Key Concepts](key_concepts.md)
+Key Concepts
 -------------------------------
 How each tool is properly used.
+
+* [Frontend Integrations](Key\ Concepts/frontend.md)
+* [Dialogflow](Key\ Concepts/dialogflow.md)
+* [Heroku's Request Fulfillment](Key\ Concepts/heroku.md)
 
 Installation
 -------------------------------
