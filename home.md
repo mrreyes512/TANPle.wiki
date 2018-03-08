@@ -36,31 +36,31 @@ Interested in installing this yourself? Lets walk through how to get this launch
 > Make sure and log into Heroku CLI by: `$ heroku login`
 
 ### 2 - Build Your CI/CD Pipeline
-Heroku offers a deploy from Git option. This allows remote monitoring from Github, or Bitbucket, but for this walkthrough, we'll use Heroku's own Git infrastructure.
+  Heroku offers a deploy from Git option. This allows remote monitoring from Github, or Bitbucket, but for this walkthrough, we'll use Heroku's own Git infrastructure.
 
-**Clone your deployed webhook locally by**
-```
-$ heroku apps
-$ heroku git:clone -a <your app name>
-```
-**Verify your remote is set up properly**
-```
-$ cd <your app name>
-$ git remote -v
-heroku  https://git.heroku.com/<your app name>
-```
+  **Clone your deployed webhook locally by**
+  ```
+  $ heroku apps
+  $ heroku git:clone -a <your app name>
+  ```
+  **Verify your remote is set up properly**
+  ```
+  $ cd <your app name>
+  $ git remote -v
+  heroku  https://git.heroku.com/<your app name>
+  ```
 
-Make a change to the README file as a test, then push back to Heroku to verify your app redeploys automatically.
-```
-$ git add .
-$ git commit -am "make it better"
-$ git push heroku master
-```
+  Make a change to the README file as a test, then push back to Heroku to verify your app redeploys automatically.
+  ```
+  $ git add .
+  $ git commit -am "make it better"
+  $ git push heroku master
+  ```
 
-**Watch the application logs with:**
-```
-$ heroku logs -t -a <your app name>
-```
+  **Watch the application logs with:**
+  ```
+  $ heroku logs -t -a <your app name>
+  ```
 
 ### 3 - Deploy Your Database
 * Spinning up a [Postgres DB addon on Heroku](https://devcenter.heroku.com/articles/heroku-postgresql#provisioning-heroku-postgres) is as simple as:
