@@ -63,7 +63,7 @@ $ heroku logs -t -a <your app name>
 ```
 
 ### 3 - Deploy Your Database
-* Spinning up a [Postgres DB addon on Heroku](https://devcenter.heroku.com/articles/heroku-postgresql#provisioning-heroku-postgres) is as simple as:
+Spinning up a [Postgres DB addon on Heroku](https://devcenter.heroku.com/articles/heroku-postgresql#provisioning-heroku-postgres) is as simple as:
 ```
 $ heroku addons:create heroku-postgresql:hobby-dev
 ```
