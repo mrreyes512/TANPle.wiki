@@ -20,9 +20,9 @@ Key Concepts
 -------------------------------
 How each tool is properly used.
 
-* [Frontend Integrations](Key\ Concepts/frontend.md)
-* [Dialogflow](Key\ Concepts/dialogflow.md)
-* [Heroku's Request Fulfillment](Key\ Concepts/heroku.md)
+* [Frontend Integrations](Key\ Concepts/frontend)
+* [Dialogflow](Key\ Concepts/dialogflow)
+* [Heroku's Request Fulfillment](Key\ Concepts/heroku)
 
 Installation
 -------------------------------
