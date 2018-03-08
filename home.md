@@ -68,11 +68,11 @@ $ heroku logs -t -a <your app name>
 $ heroku addons:create heroku-postgresql:hobby-dev
 ```
 
-### 4 - Stand up the DB Schema
+**Stand up the DB Schema**
 
 > TODO: Make a cool python script to build schema
 
-### 5 - Stand up Dialogflow
+### 4 - Stand up Dialogflow
 
 
 
