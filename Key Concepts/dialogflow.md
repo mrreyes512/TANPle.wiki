@@ -60,7 +60,6 @@ Fulfillment
 
 More References
 -------------------------------
-
-    [Dialogflow - Machine Learning](https://dialogflow.com/docs/machine-learning)
-    [Dialogflow - Agents](https://dialogflow.com/docs/agents)
-    [Dialogflow - Integrations](https://dialogflow.com/docs/integrations/)
+* [Dialogflow - Machine Learning](https://dialogflow.com/docs/machine-learning)
+* [Dialogflow - Agents](https://dialogflow.com/docs/agents)
+* [Dialogflow - Integrations](https://dialogflow.com/docs/integrations/)
