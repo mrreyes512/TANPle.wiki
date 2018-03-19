@@ -44,7 +44,12 @@ In short: An agent transforms natural user requests into actionable data. Agents
 
 Intents
 -------------------------------
+An intent represents a mapping between what a user says and what action should be taken by your software.
 
+Intent interfaces have the following sections:
+Training Phrases, Action, Response, Contexts
+
+[![Dialogflow Intents](../www/dialogflow_intent.png)](https://dialogflow.com/docs/intents)
 
 Entities
 -------------------------------
