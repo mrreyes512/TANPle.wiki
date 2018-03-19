@@ -28,14 +28,14 @@ Installation
 -------------------------------
 Interested in installing this yourself? Lets walk through how to get this launched so you can test things out.
 
-### 1 - Deploy Your Webhook
+#### 1 - Deploy Your Webhook
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/mrreyes512/TANPle/tree/feature/polish) <- This will fork the TANPle project and deploy on your own instance of Heroku. You will have to come up with a **unique Application name**. Please jot it down, you'll need it below.
 
 * Download the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli), and it will allow you to interact with your app as if it were local to your laptop.
 
 > Make sure and log into Heroku CLI by: `$ heroku login`
 
-### 2 - Build Your CI/CD Pipeline
+#### 2 - Build Your CI/CD Pipeline
 Heroku offers a deploy from Git option. This allows remote monitoring from Github, or Bitbucket, but for this walkthrough, we'll use Heroku's own Git infrastructure.
 
 **Clone your deployed webhook locally by**
@@ -62,7 +62,7 @@ $ git push heroku master
 $ heroku logs -t -a <your app name>
 ```
 
-### 3 - Deploy Your Database
+#### 3 - Deploy Your Database
 **Install Free Postgres addon**
 
 Spinning up a [Postgres DB addon on Heroku](https://devcenter.heroku.com/articles/heroku-postgresql#provisioning-heroku-postgres) is as simple as:
@@ -74,15 +74,16 @@ $ heroku addons:create heroku-postgresql:hobby-dev
 
 > TODO: Make a cool python script to build schema
 
-### 4 - Stand up Dialogflow
+#### 4 - Stand up Dialogflow
 
-
+You'll need to create a Dialogflow account
+For this step I'll need to add you to the existing project on Dialogflow. [Send me an email](mailto:mark.reyes@charter.com), and We'll get you added to the project's contributors.
 
 Contributing
 -------------------------------
 Have an idea and want to contribute?
 
-* Follow the Installation walkthrough
+* Follow the [Installation Walkthrough](https://gitlab.one.twcbiz.com/mreyes/TANPle/wikis/home#installation) above
 * Read our [![Contributing Guide](www/button_contributing_guide.png)](https://gitlab.one.twcbiz.com/mreyes/TANPle/wikis/contributing)
 * Submit a [![Merge Request](www/button_merge_request.png)](https://gitlab.one.twcbiz.com/mreyes/TANPle/merge_requests)
 
