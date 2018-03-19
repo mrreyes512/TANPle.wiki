@@ -1,5 +1,3 @@
-What is Dialogflow?
--------------------------------
 [Dialogflow](https://dialogflow.com/) allows you to build rich conversational experiences with natural language conversations. It will give users new ways to interact with your application by building engaging voice and text-based conversational interfaces.
 
 ##### Natural Language Processing and Machine Learning
