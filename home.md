@@ -78,9 +78,13 @@ $ heroku addons:create heroku-postgresql:hobby-dev
 
 
 
-[Contributing](contributing.md)
+Contributing
 -------------------------------
-Learn how to properly run this project yourself.
+Have an idea and want to contribute?
+
+* Follow the Installation walkthrough
+* Read our [Contributing Guide](contributing.md)
+* Submit a [![Merge Request](www/button_merge_request.png)](https://gitlab.one.twcbiz.com/mreyes/TANPle/merge_requests)
 
 
 ## Authors
