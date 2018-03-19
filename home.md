@@ -72,6 +72,23 @@ $ heroku addons:create heroku-postgresql:hobby-dev
 
 **Stand up the DB Schema**
 
+Once the database is setup we should promote it such that the `DATABASE_URL` environment variable will be set:
+
+```
+$ heroku pg:promote HEROKU_POSTGRESQL_COLOR
+Promoting HEROKU_POSTGRESQL_COLOR_URL to DATABASE_URL... done
+```
+
+For the next step, we'll connect to Heroku's running python instance, and create the database manually:
+```
+$ heroku run python -a <your app name>
+Running python on ⬢ <your app name>... up, run.5560 (Free)
+Python 3.6.4 (default, Jan  8 2018, 15:21:09)
+
+>>> from app import db
+>>> db.create_all()
+```
+
 > TODO: Make a cool python script to build schema
 
 #### 4 - Stand up Dialogflow
@@ -98,4 +115,5 @@ Have an idea and want to contribute?
 * [Kevin D - Introduction to Dialogflow](https://youtu.be/DkZmVLHoCLo)
 * [Naresh Ganatra - building a Chatbot](https://youtu.be/V_oi_tf0AIw)
 * [Dialogflow's Yahoo Weather Webhook](https://github.com/dialogflow/fulfillment-webhook-weather-python)
+* [Yuval Adam - PostgreSQOL on Herku](http://blog.y3xz.com/blog/2012/08/16/flask-and-postgresql-on-heroku)
 * Special Thanks to Graham and Clara for their Python expertise and guidance.
