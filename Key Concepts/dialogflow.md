@@ -20,7 +20,7 @@ Single button [click integrations](https://dialogflow.com/docs/integrations) all
 ##### Summary - TL;DR
 Dialogflow will process a conversation with users to parse parameters and send them to your application for processing.
 
-Dialogflow Terminology (Rosetta Stone)
+**Dialogflow Terminology (Rosetta Stone)**
 
 | Term | Translation |
 | --- | --- |
@@ -60,6 +60,6 @@ Fulfillment
 
 More References
 -------------------------------
-[Dialogflow - Machine Learning](https://dialogflow.com/docs/machine-learning)
-[Dialogflow - Agents](https://dialogflow.com/docs/agents)
-[Dialogflow - Integrations](https://dialogflow.com/docs/integrations/)
+  [Dialogflow - Machine Learning](https://dialogflow.com/docs/machine-learning)
+  [Dialogflow - Agents](https://dialogflow.com/docs/agents)
+  [Dialogflow - Integrations](https://dialogflow.com/docs/integrations/)
