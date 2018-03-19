@@ -69,7 +69,7 @@ Contexts represent the current context of a user's request. This is helpful for 
 
 For example, if a user is listening to music and finds a band that catches their interest, they might say something like: “I want to hear more of them”. As a developer, you can include the name of the band in the context with the request, so that the agent can use it in other intents.
 
-[![Dialogflow Contexts](dialogflow_context.png)](https://dialogflow.com/docs/contexts)
+[![Dialogflow Contexts](../www/dialogflow_context.png)](https://dialogflow.com/docs/contexts)
 
 Fulfillment
 -------------------------------
