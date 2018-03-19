@@ -20,7 +20,7 @@ Key Concepts
 -------------------------------
 How each tool is properly used.
 
-* [Frontend Integrations](Key\ Concepts/frontend)
+* [Frontend Integrations](https://dialogflow.com/docs/integrations)
 * [Dialogflow](Key\ Concepts/dialogflow)
 * [Heroku's Request Fulfillment](Key\ Concepts/heroku)
 
