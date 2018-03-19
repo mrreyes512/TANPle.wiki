@@ -14,7 +14,7 @@ Single button [click integrations](https://dialogflow.com/docs/integrations) all
 [![Dialogflow Integrations](../www/dialogflow_integrations.png)](https://dialogflow.com/docs/integrations)
 
 ##### Summary - TL;DR
-Dialogflow will process a conversation with users to parse parameters and send them to your application for processing.
+Dialogflow will process a conversation with a user in order to parse parameters and send them to your application for processing.
 
 **Dialogflow Terminology (Rosetta Stone)**
 
