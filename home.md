@@ -83,7 +83,7 @@ Contributing
 Have an idea and want to contribute?
 
 * Follow the Installation walkthrough
-* Read our [![Contributing Guide](www/button_contributing_guide.png)](contributing.md)
+* Read our [![Contributing Guide](www/button_contributing_guide.png)](https://gitlab.one.twcbiz.com/mreyes/TANPle/wikis/contributing)
 * Submit a [![Merge Request](www/button_merge_request.png)](https://gitlab.one.twcbiz.com/mreyes/TANPle/merge_requests)
 
 
