@@ -4,10 +4,15 @@ What is Dialogflow?
 -------------------------------
 [Dialogflow](https://dialogflow.com/) allows you to build rich conversational experiences with natural language conversations. It will give users new ways to interact with your application by building engaging voice and text-based conversational interfaces.
 
-With Dialogflow's Natural Language Processing(NLP) and [Machine Learning](https://dialogflow.com/docs/machine-learning), it allows your agent to understand a user's interactions as natural language and convert them into structured data.
+##### Natural Language Processing and Machine Learning
+With Dialogflow's Natural Language Processing(NLP) and [Machine Learning](https://dialogflow.com/docs/machine-learning), it allows your agent to understand a user's interactions as natural language and convert them into structured data. Your agent uses machine learning algorithms to match user requests to specific intents and uses entities to extract relevant data from them.
 
+##### Training and Analytics
 Over time an agent “learns” both from the examples you provide in the Training Phrases and the language models developed by Dialogflow. Based on this data, it builds a model (algorithm) for making decisions on which intent should be triggered by a user input and what data needs to be extracted. This algorithm is unique to your agent.
 
+Dialogflow will show conversations with the agent for review and performance improvements. Each user request is a list item, showing the intent that will be used for processing, as well as the current parameter annotation. You can reassign inputs to correct intents and fix annotations.
+
+##### Integrations
 Single button [click integrations](https://dialogflow.com/docs/integrations) allow you to bring your conversational app to any platform your users are on, such as the Google Assistant, Slack, Spark, Alexa and SMS.
 
 [![Dialogflow Integrations](../www/dialogflow_integrations.png)](https://dialogflow.com/docs/integrations)
