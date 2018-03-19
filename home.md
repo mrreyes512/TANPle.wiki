@@ -3,7 +3,7 @@
 
 The concept of TANPle is taking the blind-calls inbound that clog up Customer Support lines and turning it into a bot-facilitated digital ticket experience. By gathering just a little information up front, TANPle will allow support teams to do a little pre-engagement leg-work, and possibly resolve issues prior to customer call-back.
 
-> Please read the **project README** for more details and instructions for usage.
+> Please read the **[project README](https://gitlab.one.twcbiz.com/mreyes/TANPle/blob/master/README.md)** for more details and instructions for usage.
 
 
 Project Architecture
