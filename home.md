@@ -93,7 +93,7 @@ Python 3.6.4 (default, Jan  8 2018, 15:21:09)
 
 #### 4 - Stand up Dialogflow
 
-You'll need to create a Dialogflow account
+You'll need to create a [Dialogflow account](https://console.dialogflow.com/api-client/authorize_url_google/nopopup)
 For this step I'll need to add you to the existing project on Dialogflow. [Send me an email](mailto:mark.reyes@charter.com), and We'll get you added to the project's contributors.
 
 Contributing
@@ -114,6 +114,7 @@ Have an idea and want to contribute?
 
 * [Kevin D - Introduction to Dialogflow](https://youtu.be/DkZmVLHoCLo)
 * [Naresh Ganatra - building a Chatbot](https://youtu.be/V_oi_tf0AIw)
-* [Dialogflow's Yahoo Weather Webhook](https://github.com/dialogflow/fulfillment-webhook-weather-python)
 * [Yuval Adam - PostgreSQOL on Herku](http://blog.y3xz.com/blog/2012/08/16/flask-and-postgresql-on-heroku)
+* [Dialogflow - Building your first agent](https://dialogflow.com/docs/getting-started/building-your-first-agent)
+* [Dialogflow's Yahoo Weather Webhook](https://github.com/dialogflow/fulfillment-webhook-weather-python)
 * Special Thanks to Graham and Clara for their Python expertise and guidance.
