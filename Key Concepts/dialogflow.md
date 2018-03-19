@@ -81,5 +81,8 @@ Your web service receives a POST request from Dialogflow. This is in the form of
 More References
 -------------------------------
 * [Dialogflow - Machine Learning](https://dialogflow.com/docs/machine-learning)
-* [Dialogflow - Agents](https://dialogflow.com/docs/agents)
 * [Dialogflow - Integrations](https://dialogflow.com/docs/integrations/)
+* [Dialogflow - Agents](https://dialogflow.com/docs/agents)
+* [Dialogflow - Intents](https://dialogflow.com/docs/intents)
+* [Dialogflow - Contexts](https://dialogflow.com/docs/contexts)
+* [Dialogflow - Fulfillment](https://dialogflow.com/docs/fulfillment)
