@@ -53,14 +53,29 @@ Training Phrases, Action, Response, Contexts
 
 Entities
 -------------------------------
+Entities are used for extracting parameter values from natural language inputs. Any important data you want to get from a user's request, will have a corresponding entity. You will not need to create entities for every possible concept mentioned in the agent – only for those needed for actionable data.
+
+Examples of Entities could be:
+
+* Given Name
+* Technician ID
+* Circuit ID
+* Contact Information
 
 
 Contexts
 -------------------------------
+Contexts represent the current context of a user's request. This is helpful for differentiating phrases which may be vague or have different meanings depending on the user’s preferences, geographic location, the current page in an app, or the topic of conversation.
 
+For example, if a user is listening to music and finds a band that catches their interest, they might say something like: “I want to hear more of them”. As a developer, you can include the name of the band in the context with the request, so that the agent can use it in other intents.
+
+[![Dialogflow Contexts](dialogflow_context.png)](https://dialogflow.com/docs/contexts)
 
 Fulfillment
 -------------------------------
+Dialogflow fulfillments allow you to pass information from a matched intent into a web service and get a result from it. Once you have captured all actionable data from the user's conversation, you will be able to make a Webhook request to your backend service.
+
+Your web service receives a POST request from Dialogflow. This is in the form of the response to a user query, matched by intents with webhook enabled.
 
 
 More References
