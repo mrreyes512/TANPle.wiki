@@ -25,7 +25,7 @@ This will allow the below commands:
 
 Make your changes and test.
 
-**Once complete with work** push your feature branch with: `git push origin feature/MY_FEATURE` then submit a [![Merge Request](.../www/button_merge_request.png)](https://gitlab.one.twcbiz.com/mreyes/TANPle/merge_requests) through Gitlab, and profit!
+**Once complete with work** push your feature branch with: `git push origin feature/MY_FEATURE` then submit a [![Merge Request](www/button_merge_request.png)](https://gitlab.one.twcbiz.com/mreyes/TANPle/merge_requests) through Gitlab, and profit!
 
 
 Unit Tests
