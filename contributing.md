@@ -3,7 +3,7 @@ Have an idea and want to contribute?
 * Clone the TANPLe repo
 * Follow the [Installation Walkthrough](https://gitlab.one.twcbiz.com/mreyes/TANPle/wikis/home#installation) on the wiki
 * Create a feature branch (see git flow below)
-* Validate your branch passes the unit tests
+* Validate your branch passes the [unit tests](https://gitlab.one.twcbiz.com/mreyes/TANPle/wikis/contributing#unit-tests)
 * Submit a [![Merge Request](www/button_merge_request.png)](https://gitlab.one.twcbiz.com/mreyes/TANPle/merge_requests)
 
 
