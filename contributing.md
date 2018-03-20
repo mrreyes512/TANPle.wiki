@@ -39,5 +39,5 @@ We use [SemVer](http://semver.org/) for versioning. For the versions available, 
 
 More References
 -------------------------------
-[Vincent Driessen's branching model](http://nvie.com/posts/a-successful-git-branching-model/)
-[Git Flow cheat sheet and Homebrew installation](https://danielkummer.github.io/git-flow-cheatsheet/)
+* [Vincent Driessen's branching model](http://nvie.com/posts/a-successful-git-branching-model/)
+* [Git Flow cheat sheet and Homebrew installation](https://danielkummer.github.io/git-flow-cheatsheet/)
