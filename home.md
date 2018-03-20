@@ -114,7 +114,7 @@ Have an idea and want to contribute?
 
 * [Kevin D - Introduction to Dialogflow](https://youtu.be/DkZmVLHoCLo)
 * [Naresh Ganatra - building a Chatbot](https://youtu.be/V_oi_tf0AIw)
-* [Yuval Adam - PostgreSQOL on Herku](http://blog.y3xz.com/blog/2012/08/16/flask-and-postgresql-on-heroku)
+* [Yuval Adam - PostgreSQOL on Heroku](http://blog.y3xz.com/blog/2012/08/16/flask-and-postgresql-on-heroku)
 * [Dialogflow - Building your first agent](https://dialogflow.com/docs/getting-started/building-your-first-agent)
 * [Dialogflow's Yahoo Weather Webhook](https://github.com/dialogflow/fulfillment-webhook-weather-python)
 * Special Thanks to Graham and Clara for their Python expertise and guidance.
