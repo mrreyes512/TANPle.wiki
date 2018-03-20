@@ -1,34 +1,43 @@
-# CONTRIBUTING
-**So you want to build this yourself?**
+Have an idea and want to contribute?
 
-Let's walk through the steps to get this project forked.
-
-## Deploy to Heroku
-
-Sign up for a [free account on Heroku](https://signup.heroku.com/) and then:
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/mrreyes512/TANPle/tree/feature/polish)
-
-Congratulations, you should be running your own instance of the TANPLe's Webhook, and backend Postgres data storage.
+* Clone the TANPLe repo
+* Follow the [Installation Walkthrough](https://gitlab.one.twcbiz.com/mreyes/TANPle/wikis/home#installation) on the wiki
+* Create a feature branch (see git flow below)
+* Validate your branch passes the unit tests
+* Submit a [![Merge Request](.../www/button_merge_request.png)](https://gitlab.one.twcbiz.com/mreyes/TANPle/merge_requests)
 
 
----------------------------------------
+Git Flow
+-------------------------------
+This project's branching model protects the Master and Develop branch from direct commits and merges in from Feature branches.
+We consider Master to be the main branch where source code reflects a production-ready state.
+We consider Develop to be the main branch where source code reflects a state with the latest delivered development changes for the next release.
 
-## Running the tests
-
-Explain how to run the automated tests for this system
-
-### Break down into end to end tests
-
-Explain what these tests test and why
-
+Installing a git flow client will help to ensure that feature branches are forked and merged appropratly. I recommend installing via Homebrew:
 ```
-Give an example
+$ brew install git-flow-avh
 ```
+This will allow the below commands:
 
-### And coding style tests
+![Git Flow Commands](../www/git_flow_commands.png)
 
-Explain what these tests test and why
+**Please start your work** with `git flow feature start MY_FEATURE`. This will fork the Develop branch and create your local branch: *feature/MY_FEATURE*
 
-## Versioning
+Make your changes and test.
 
+**Once complete with work** push your feature branch with: `git push origin feature/MY_FEATURE` then submit a [![Merge Request](.../www/button_merge_request.png)](https://gitlab.one.twcbiz.com/mreyes/TANPle/merge_requests) through Gitlab, and profit!
+
+
+Unit Tests
+-------------------------------
+> TODO: finish feature/unit_test branch for testing
+
+Versioning
+-------------------------------
 We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/your/project/tags).
+
+
+More References
+-------------------------------
+[Vincent Driessen's branching model](http://nvie.com/posts/a-successful-git-branching-model/)
+[Git Flow cheat sheet and Homebrew installation](https://danielkummer.github.io/git-flow-cheatsheet/)
