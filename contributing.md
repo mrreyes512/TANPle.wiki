@@ -4,7 +4,7 @@ Have an idea and want to contribute?
 * Follow the [Installation Walkthrough](https://gitlab.one.twcbiz.com/mreyes/TANPle/wikis/home#installation) on the wiki
 * Create a feature branch (see git flow below)
 * Validate your branch passes the unit tests
-* Submit a [![Merge Request](.../www/button_merge_request.png)](https://gitlab.one.twcbiz.com/mreyes/TANPle/merge_requests)
+* Submit a [![Merge Request](www/button_merge_request.png)](https://gitlab.one.twcbiz.com/mreyes/TANPle/merge_requests)
 
 
 Git Flow
@@ -19,7 +19,7 @@ $ brew install git-flow-avh
 ```
 This will allow the below commands:
 
-![Git Flow Commands](../www/git_flow_commands.png)
+![Git Flow Commands](www/git_flow_commands.png)
 
 **Please start your work** with `git flow feature start MY_FEATURE`. This will fork the Develop branch and create your local branch: *feature/MY_FEATURE*
 
