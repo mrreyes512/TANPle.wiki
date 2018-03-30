@@ -39,26 +39,26 @@ Interested in installing this yourself? Lets walk through how to get this launch
 Heroku offers a deploy from Git option. This allows remote monitoring from Github, or Bitbucket, but for this walkthrough, we'll use Heroku's own Git infrastructure.
 
 **Clone your deployed webhook locally by**
-```
+```bash
 $ heroku apps
 $ heroku git:clone -a <your app name>
 ```
 **Verify your remote is set up properly**
-```
+```bash
 $ cd <your app name>
 $ git remote -v
 heroku  https://git.heroku.com/<your app name>
 ```
 
 Make a change to the README file as a test, then push back to Heroku to verify your app redeploys automatically.
-```
+```bash
 $ git add .
 $ git commit -am "make it better"
 $ git push heroku master
 ```
 
 **Watch the application logs with:**
-```
+```bash
 $ heroku logs -t -a <your app name>
 ```
 
@@ -66,7 +66,7 @@ $ heroku logs -t -a <your app name>
 **Install Free Postgres addon**
 
 Spinning up a [Postgres DB addon on Heroku](https://devcenter.heroku.com/articles/heroku-postgresql#provisioning-heroku-postgres) is as simple as:
-```
+```bash
 $ heroku addons:create heroku-postgresql:hobby-dev
 ```
 
@@ -74,13 +74,13 @@ $ heroku addons:create heroku-postgresql:hobby-dev
 
 Once the database is setup we should promote it such that the `DATABASE_URL` environment variable will be set:
 
-```
+```bash
 $ heroku pg:promote HEROKU_POSTGRESQL_COLOR
 Promoting HEROKU_POSTGRESQL_COLOR_URL to DATABASE_URL... done
 ```
 
 For the next step, we'll connect to Heroku's running python instance, and create the database manually:
-```
+```bash
 $ heroku run python -a <your app name>
 Running python on ⬢ <your app name>... up, run.5560 (Free)
 Python 3.6.4 (default, Jan  8 2018, 15:21:09)
